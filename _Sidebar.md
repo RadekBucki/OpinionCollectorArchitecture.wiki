@@ -2,4 +2,4 @@
 
 [**Backend Repository**](https://github.com/RadekBucki/OpinionCollectorBackend)
 
-[**Frontend Repository**](https://github.com/RadekBucki/)
+[**Frontend Repository**](https://github.com/RadekBucki/OpinionCollectorFrontend)
