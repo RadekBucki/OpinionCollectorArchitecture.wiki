@@ -1,6 +1,6 @@
 Welcome to the Opinion Collector Architecture wiki!
 
-This repository is Part of Opinion Collector project:
+This repository is part of Opinion Collector project:
 
 | Responsibility | Link                                                       |
 | -------------- | ---------------------------------------------------------- |
